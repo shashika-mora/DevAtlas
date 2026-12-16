@@ -1,5 +1,9 @@
 # Collaboration workspace
 
+Before GitHub work, Codex and Antigravity must read the local `GITHUB-SAFETY.md` when available. Keep work local until the intended account, destination, permissions and publication scope are confirmed. Prior task requests do not carry forward. Never bypass restrictions, use a second free personal login for recovery, automate engagement or publish sensitive data. Review staged content and outgoing history. If eligibility is unclear, consult GitHub Support before any remote write.
+
+Preserve intentionally tracked guidance. Use synthetic repository fixtures. Do not share real checkout paths, repository inventories, private remotes, caches or user databases in examples or diagnostics.
+
 This directory contains the small amount of collaboration state that should be shared with the repository. `README.md` describes the working agreement, and `agent-log.md` records concise, dated handoffs. Generated scratch files, temporary reports, and runtime agent artifacts remain ignored by the repository rules.
 
 ## Working agreement
